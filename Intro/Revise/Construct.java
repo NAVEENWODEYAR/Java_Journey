@@ -18,6 +18,7 @@
         }
         public static void main(String [] args){
 
+System.out.println("Constructor demo program");
             Construct c = new Construct(2,"Bella");
             Construct c1 = new Construct();
 
